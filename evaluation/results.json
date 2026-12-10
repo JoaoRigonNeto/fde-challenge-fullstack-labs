@@ -1,0 +1,16 @@
+{
+  "threshold": 0.8,
+  "extraction_accuracy": 0.737,
+  "match_precision": 0.917,
+  "match_recall": 0.647,
+  "additional_metrics": {
+    "evaluated_rfqs": [
+      "rfq_01_email",
+      "rfq_02_clearwater",
+      "rfq_03_tricounty"
+    ],
+    "answer_lines": 19,
+    "quantity_accuracy": 1.0,
+    "claimed_matches": 12
+  }
+}

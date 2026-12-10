@@ -1,0 +1,5 @@
+[project]
+name = "fde-challenge-fullstack-labs"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["pydantic>=2", "pypdf>=4", "openpyxl>=3", "openai>=1", "python-dotenv>=1"]
